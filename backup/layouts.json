@@ -1,0 +1,2711 @@
+[
+  {
+    "id": "layout-mwry9nf3jj7",
+    "room": "wg-zimmer",
+    "name": "Alt",
+    "plan": {
+      "added": [],
+      "moved": {},
+      "cleared": {},
+      "deleted": [],
+      "stashed": []
+    },
+    "updated": 1795358788815,
+    "by": "tab-45it4ngh",
+    "created_at": "2026-11-22T14:46:28.976724+00:00"
+  },
+  {
+    "id": "layout-mwrwcmqczkj",
+    "room": "wg-zimmer",
+    "name": "Isi",
+    "plan": {
+      "added": [],
+      "moved": {
+        "sheepskin": {
+          "p": [
+            0.2,
+            0.012,
+            0.17
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        }
+      },
+      "trash": [
+        {
+          "p": [
+            1.498,
+            0,
+            -1.131
+          ],
+          "r": 4.7124,
+          "id": "custom-mwrwedfu7gn0",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Gunnared beige)",
+          "opts": {
+            "legs": "BANKABY Metall/schwarz 16 cm",
+            "side": "links",
+            "cover": "Gunnared beige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.492,
+            0,
+            -2.07
+          ],
+          "r": 4.7124,
+          "id": "custom-mwrwf9lrlz68",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            0,
+            4.68
+          ],
+          "r": -1.5708,
+          "id": "custom-mwrwhq7fsg8v",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.2,
+            1.199,
+            2.03
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrwgf7qlkem",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (40 × 50 cm)",
+          "opts": {
+            "size": "40 × 50 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            0.94,
+            0.09
+          ],
+          "r": -1.5708,
+          "id": "custom-mwrwi5kmviqf",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        }
+      ],
+      "cleared": {},
+      "deleted": [
+        "calendar",
+        "clock",
+        "pegboard",
+        "desk",
+        "office-chair",
+        "tv-cabinet",
+        "wardrobe",
+        "tambour",
+        "side-table",
+        "clothes-rack",
+        "boxes",
+        "ficus",
+        "floor-plant",
+        "candles",
+        "suitcase",
+        "laundry-bin",
+        "backpack",
+        "board",
+        "mirror",
+        "ceiling-lamp",
+        "sheepskin"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1795357937671,
+    "by": "tab-9ltavtca",
+    "created_at": "2026-11-22T20:54:01.22672+00:00"
+  },
+  {
+    "id": "layout-mwry855rs7g",
+    "room": "wg-zimmer",
+    "name": "Isi‘s Entwurf",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mws8o6070ifo",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {},
+      "cleared": {},
+      "deleted": [
+        "calendar",
+        "clock",
+        "pegboard",
+        "desk",
+        "sheepskin",
+        "office-chair",
+        "tv-cabinet",
+        "wardrobe",
+        "tambour",
+        "side-table",
+        "clothes-rack",
+        "boxes",
+        "ficus",
+        "floor-plant",
+        "candles",
+        "suitcase",
+        "laundry-bin",
+        "backpack",
+        "board",
+        "mirror",
+        "ceiling-lamp",
+        "bed"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1795376262263,
+    "by": "tab-68up9eku",
+    "created_at": "2026-11-22T14:45:18.61921+00:00"
+  },
+  {
+    "id": "layout-mwtreghej29",
+    "room": "wg-zimmer",
+    "name": "Layout 8",
+    "plan": {
+      "added": [],
+      "moved": {
+        "plate": {
+          "p": [
+            -0.55,
+            0.745,
+            0.11
+          ],
+          "r": 0,
+          "parent": "desk"
+        }
+      },
+      "cleared": {},
+      "deleted": [],
+      "stashed": []
+    },
+    "updated": 1795468208146,
+    "by": "tab-tq988a1l",
+    "created_at": "2026-11-23T21:09:48.320139+00:00"
+  },
+  {
+    "id": "layout-mwtr9rroxkv",
+    "room": "wg-zimmer",
+    "name": "Test",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            -0.341,
+            0,
+            -0.724
+          ],
+          "r": 0,
+          "id": "custom-mwtral5keou7",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (13 × 18 cm)",
+          "opts": {
+            "size": "13 × 18 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.84,
+            0,
+            -2.14
+          ],
+          "r": 0,
+          "id": "custom-mwtraulxkf53",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-aterloega.ts",
+          "kind": "custom",
+          "name": "IKEA ÅTERLÖGA Pouf mit Stauraum (Kilanda dunkelgrau)",
+          "opts": {
+            "cover": "Kilanda dunkelgrau"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {
+        "bed": {
+          "p": [
+            1.229,
+            0,
+            0.22
+          ],
+          "r": 4.7124,
+          "parent": "room"
+        },
+        "clothes-rack": {
+          "p": [
+            1.3,
+            0,
+            -2.754
+          ],
+          "r": 0,
+          "parent": "room"
+        }
+      },
+      "cleared": {},
+      "deleted": [
+        "calendar",
+        "clock",
+        "pegboard",
+        "desk",
+        "sheepskin",
+        "office-chair",
+        "tv-cabinet",
+        "wardrobe",
+        "tambour",
+        "side-table",
+        "boxes",
+        "ficus",
+        "floor-plant",
+        "candles",
+        "suitcase",
+        "laundry-bin",
+        "backpack",
+        "board",
+        "mirror",
+        "ceiling-lamp"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1795468073086,
+    "by": "tab-5hm6n3uu",
+    "created_at": "2026-11-23T21:06:09.849308+00:00"
+  },
+  {
+    "id": "layout-mwrv4d5v",
+    "room": "wg-zimmer",
+    "name": "Tobi 1",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            2.02,
+            0,
+            -2.768
+          ],
+          "r": 12.5664,
+          "id": "custom-mwrs1w012jc9",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.08,
+            0,
+            0.18
+          ],
+          "r": 7.854,
+          "id": "custom-mwrs38aaf13o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-stockholm-sideboard.ts",
+          "kind": "custom",
+          "name": "IKEA STOCKHOLM 2025 Sideboard Eiche",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.12,
+            0,
+            -2.768
+          ],
+          "r": 12.5664,
+          "id": "custom-mwsbnvk1sejv",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqz5uieas",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,20 m)",
+          "opts": {
+            "hang": "2,20 m"
+          }
+        },
+        {
+          "p": [
+            1.36,
+            0,
+            1.35
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsbth8849yw",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {
+        "tv": {
+          "p": [
+            -2.13,
+            0.87,
+            0.21
+          ],
+          "r": 7.854,
+          "parent": "room"
+        },
+        "bed": {
+          "p": [
+            0.92,
+            0,
+            -1.955
+          ],
+          "r": 6.2832,
+          "parent": "room"
+        },
+        "desk": {
+          "p": [
+            -1.18,
+            0,
+            2.461
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "ficus": {
+          "p": [
+            -1.94,
+            0,
+            -0.1
+          ],
+          "r": 0,
+          "parent": "room"
+        },
+        "mouse": {
+          "p": [
+            0.18,
+            0.761,
+            0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "laptop": {
+          "p": [
+            0.35,
+            0.745,
+            -0.19
+          ],
+          "r": 6.0214,
+          "parent": "desk"
+        },
+        "pothos": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "parent": "tambour"
+        },
+        "keyboard": {
+          "p": [
+            -0.09,
+            0.755,
+            -0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "suitcase": {
+          "p": [
+            0.47,
+            0.659,
+            0.127
+          ],
+          "r": 1.5708,
+          "parent": "duvet"
+        },
+        "wardrobe": {
+          "p": [
+            -1.232,
+            0,
+            -2.698
+          ],
+          "r": 6.2832,
+          "parent": "room"
+        },
+        "gooseneck": {
+          "p": [
+            -0.75,
+            0.745,
+            -0.36
+          ],
+          "r": -2.0944,
+          "parent": "desk"
+        },
+        "sheepskin": {
+          "p": [
+            -0.31,
+            0.01,
+            2
+          ],
+          "r": 0,
+          "parent": "room"
+        },
+        "side-table": {
+          "p": [
+            0.51,
+            0,
+            -2.03
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "tv-cabinet": {
+          "p": [
+            0.68,
+            0,
+            -0.14
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "pillow-mint": {
+          "p": [
+            -0.25,
+            0.964,
+            -0.713
+          ],
+          "r": 0.25,
+          "parent": "bed"
+        },
+        "office-chair": {
+          "p": [
+            -1.25,
+            0,
+            1.95
+          ],
+          "r": 0.7854,
+          "parent": "room"
+        },
+        "speaker-window": {
+          "p": [
+            0.66,
+            0.745,
+            -0.2
+          ],
+          "r": -0.35,
+          "parent": "desk"
+        }
+      },
+      "trash": [
+        {
+          "d": 0.48,
+          "h": 0.78,
+          "p": [
+            -1.502,
+            0,
+            0.198
+          ],
+          "r": 0,
+          "w": 0.8,
+          "id": "cat-mwr7qpod3l37",
+          "url": "https://www.ikea.com/de/de/p/jaettebo-2-5er-sitzelement-mit-recamiere-links-mit-nackenkissen-samsala-dunkelgelbgruen-s29490102/",
+          "kind": "catalog",
+          "name": "Kommode",
+          "type": "kommode",
+          "color": "#f2f1ec",
+          "parent": "room"
+        },
+        {
+          "d": 2,
+          "h": 0.45,
+          "p": [
+            -0.82,
+            0,
+            -0.382
+          ],
+          "r": -0.2618,
+          "w": 1.4,
+          "id": "cat-mwr7rb9dmbrd",
+          "kind": "catalog",
+          "name": "Bett",
+          "type": "bett",
+          "color": "#9aa39a",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.05,
+            0,
+            -1.343
+          ],
+          "r": -1.309,
+          "id": "custom-mwrry3wtdzca",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "d": 0.9,
+          "h": 0.8,
+          "p": [
+            1.842,
+            0,
+            -2.02
+          ],
+          "r": -1.5708,
+          "w": 2,
+          "id": "cat-mwr7ar41rvrq",
+          "kind": "catalog",
+          "name": "Sofa",
+          "type": "sofa",
+          "color": "#7c8088",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.34,
+            1.4,
+            -2.956
+          ],
+          "r": 0,
+          "id": "custom-mwrrzkj64emu",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.466,
+            0,
+            -1.552
+          ],
+          "r": 0,
+          "id": "custom-mwrrzj1gr633",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.12,
+            1.4,
+            0.3
+          ],
+          "r": -1.5708,
+          "id": "custom-mwrrzpqda6rm",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.228,
+            1.4,
+            0.16
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrs0pj72prb",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.35,
+            0,
+            0.78
+          ],
+          "r": 0,
+          "id": "custom-mwrs0x6hv6yj",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.9,
+            0,
+            1.43
+          ],
+          "r": 0,
+          "id": "custom-mwrs0teeiz31",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.24,
+            0,
+            -1.95
+          ],
+          "r": 3.1416,
+          "id": "custom-mwrryz93o1kx",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "links",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.01,
+            0,
+            1.75
+          ],
+          "r": 0,
+          "id": "custom-mwrrzw54s8vg",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-omar.ts",
+          "kind": "custom",
+          "name": "IKEA OMAR Regal verzinkt",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "d": 0.35,
+          "h": 1.5,
+          "p": [
+            -1,
+            0,
+            0.95
+          ],
+          "r": 0,
+          "w": 0.35,
+          "id": "cat-mwr7rn4k0sa0",
+          "kind": "catalog",
+          "name": "Stehlampe",
+          "type": "stehlampe",
+          "color": "#f4efe4",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.1,
+            0,
+            0.11
+          ],
+          "r": 0,
+          "id": "custom-mwsbqnatffkn",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.15,
+            0,
+            0.46
+          ],
+          "r": 0,
+          "id": "custom-mwsbqieyaxbk",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqk6gpy4o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.64
+          ],
+          "r": 10.9956,
+          "id": "custom-mwsbizbvvxro",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        }
+      ],
+      "deleted": [
+        "crate",
+        "table-plant-1",
+        "table-plant-2",
+        "table-plant-3",
+        "orchid",
+        "frame-a",
+        "frame-b",
+        "mug-0",
+        "suitcase",
+        "helmet",
+        "magazines",
+        "bt-speaker",
+        "plate",
+        "papers",
+        "charger",
+        "headphones",
+        "backpack",
+        "jar",
+        "mug-1",
+        "mug-2",
+        "mandarins",
+        "roll",
+        "notepad",
+        "umbrella",
+        "cards",
+        "boxes",
+        "ficus",
+        "candles",
+        "clothes-rack",
+        "floor-plant",
+        "tambour",
+        "sheepskin",
+        "mirror",
+        "side-table",
+        "laundry-bin",
+        "board",
+        "tv-cabinet",
+        "ceiling-lamp",
+        "pegboard",
+        "clock",
+        "gooseneck",
+        "calendar"
+      ],
+      "whiteWalls": true
+    },
+    "updated": 1795381605949,
+    "by": "tab-9ltavtca",
+    "created_at": "2026-11-22T17:39:10.500734+00:00"
+  },
+  {
+    "id": "layout-mwsbuu2lc3r",
+    "room": "wg-zimmer",
+    "name": "Tobi 2",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            2.042,
+            0,
+            -2.71
+          ],
+          "r": 17.2788,
+          "id": "custom-mwrs1w012jc9",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.08,
+            0,
+            0.13
+          ],
+          "r": 7.854,
+          "id": "custom-mwrs38aaf13o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-stockholm-sideboard.ts",
+          "kind": "custom",
+          "name": "IKEA STOCKHOLM 2025 Sideboard Eiche",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.042,
+            0,
+            -0.68
+          ],
+          "r": 17.2788,
+          "id": "custom-mwsbnvk1sejv",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqz5uieas",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,20 m)",
+          "opts": {
+            "hang": "2,20 m"
+          }
+        },
+        {
+          "p": [
+            0.74,
+            0,
+            -0.26
+          ],
+          "r": 0,
+          "id": "custom-mwsfuvuiudf2",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-aterloega.ts",
+          "kind": "custom",
+          "name": "IKEA ÅTERLÖGA Pouf mit Stauraum (Kilanda dunkelgrau)",
+          "opts": {
+            "cover": "Kilanda dunkelgrau"
+          },
+          "parent": "room"
+        },
+        {
+          "d": 0.9,
+          "h": 0.8,
+          "p": [
+            1.73,
+            0,
+            0.89
+          ],
+          "r": -1.5708,
+          "w": 2,
+          "id": "cat-mwr7ar41rvrq",
+          "kind": "catalog",
+          "name": "Sofa",
+          "type": "sofa",
+          "color": "#7c8088",
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.162,
+            1.21,
+            -2.956
+          ],
+          "r": 0,
+          "id": "custom-mwsgb4u78qwo",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.41,
+            1.251,
+            -2.945
+          ],
+          "r": 0,
+          "id": "custom-mwsgbyb4zi00",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (40 × 50 cm)",
+          "opts": {
+            "size": "40 × 50 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.8,
+            0,
+            0.83
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsgem4slu2w",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-oertraesk.ts",
+          "kind": "custom",
+          "name": "IKEA ÖRTRÄSK Couchtisch",
+          "opts": {},
+          "parent": "room"
+        }
+      ],
+      "moved": {
+        "tv": {
+          "p": [
+            -2.08,
+            0.87,
+            0.13
+          ],
+          "r": 20.4204,
+          "parent": "room"
+        },
+        "bed": {
+          "p": [
+            1.229,
+            0,
+            -1.69
+          ],
+          "r": 10.9956,
+          "parent": "room"
+        },
+        "desk": {
+          "p": [
+            -1.26,
+            0,
+            2.47
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "ficus": {
+          "p": [
+            -2.079,
+            0,
+            -1.05
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "mouse": {
+          "p": [
+            0.18,
+            0.761,
+            0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "plate": {
+          "p": [
+            -0.16,
+            0.45,
+            0.02
+          ],
+          "r": 1.5708,
+          "parent": "custom-mwsft2dgg9ru"
+        },
+        "laptop": {
+          "p": [
+            0.35,
+            0.745,
+            -0.19
+          ],
+          "r": 6.0214,
+          "parent": "desk"
+        },
+        "mirror": {
+          "p": [
+            -2.225,
+            0,
+            1.32
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "pothos": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "parent": "tambour"
+        },
+        "keyboard": {
+          "p": [
+            -0.09,
+            0.755,
+            -0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "pegboard": {
+          "p": [
+            1.34,
+            0,
+            0.51
+          ],
+          "r": 0
+        },
+        "suitcase": {
+          "p": [
+            0.47,
+            0.659,
+            0.127
+          ],
+          "r": 1.5708,
+          "parent": "duvet"
+        },
+        "wardrobe": {
+          "p": [
+            -1.232,
+            0,
+            -2.698
+          ],
+          "r": 6.2832,
+          "parent": "room"
+        },
+        "gooseneck": {
+          "p": [
+            -0.75,
+            0.745,
+            -0.36
+          ],
+          "r": -2.0944,
+          "parent": "desk"
+        },
+        "sheepskin": {
+          "p": [
+            -1.06,
+            0.01,
+            2.35
+          ],
+          "r": 1.309,
+          "parent": "room"
+        },
+        "bt-speaker": {
+          "p": [
+            -1.33,
+            0,
+            -1.45
+          ],
+          "r": 0,
+          "parent": "room"
+        },
+        "side-table": {
+          "p": [
+            0.51,
+            0,
+            -2.03
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "tv-cabinet": {
+          "p": [
+            2.048,
+            0,
+            2.715
+          ],
+          "r": -1.5708,
+          "parent": "room"
+        },
+        "floor-plant": {
+          "p": [
+            -0.307,
+            0.911,
+            -0.039
+          ],
+          "r": 0,
+          "parent": "custom-mwrrzw54s8vg"
+        },
+        "laundry-bin": {
+          "p": [
+            -0.26,
+            0,
+            -2.813
+          ],
+          "r": 0,
+          "parent": "room"
+        },
+        "pillow-mint": {
+          "p": [
+            -0.25,
+            0.964,
+            -0.713
+          ],
+          "r": 0.25,
+          "parent": "bed"
+        },
+        "office-chair": {
+          "p": [
+            -1.42,
+            0,
+            1.98
+          ],
+          "r": 0.7854,
+          "parent": "room"
+        },
+        "speaker-window": {
+          "p": [
+            0.66,
+            0.745,
+            -0.2
+          ],
+          "r": -0.35,
+          "parent": "desk"
+        }
+      },
+      "trash": [
+        {
+          "d": 0.48,
+          "h": 0.78,
+          "p": [
+            -1.502,
+            0,
+            0.198
+          ],
+          "r": 0,
+          "w": 0.8,
+          "id": "cat-mwr7qpod3l37",
+          "url": "https://www.ikea.com/de/de/p/jaettebo-2-5er-sitzelement-mit-recamiere-links-mit-nackenkissen-samsala-dunkelgelbgruen-s29490102/",
+          "kind": "catalog",
+          "name": "Kommode",
+          "type": "kommode",
+          "color": "#f2f1ec",
+          "parent": "room"
+        },
+        {
+          "d": 2,
+          "h": 0.45,
+          "p": [
+            -0.82,
+            0,
+            -0.382
+          ],
+          "r": -0.2618,
+          "w": 1.4,
+          "id": "cat-mwr7rb9dmbrd",
+          "kind": "catalog",
+          "name": "Bett",
+          "type": "bett",
+          "color": "#9aa39a",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.05,
+            0,
+            -1.343
+          ],
+          "r": -1.309,
+          "id": "custom-mwrry3wtdzca",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.34,
+            1.4,
+            -2.956
+          ],
+          "r": 0,
+          "id": "custom-mwrrzkj64emu",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.466,
+            0,
+            -1.552
+          ],
+          "r": 0,
+          "id": "custom-mwrrzj1gr633",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.12,
+            1.4,
+            0.3
+          ],
+          "r": -1.5708,
+          "id": "custom-mwrrzpqda6rm",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.228,
+            1.4,
+            0.16
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrs0pj72prb",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.35,
+            0,
+            0.78
+          ],
+          "r": 0,
+          "id": "custom-mwrs0x6hv6yj",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.9,
+            0,
+            1.43
+          ],
+          "r": 0,
+          "id": "custom-mwrs0teeiz31",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.24,
+            0,
+            -1.95
+          ],
+          "r": 3.1416,
+          "id": "custom-mwrryz93o1kx",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "links",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "d": 0.35,
+          "h": 1.5,
+          "p": [
+            -1,
+            0,
+            0.95
+          ],
+          "r": 0,
+          "w": 0.35,
+          "id": "cat-mwr7rn4k0sa0",
+          "kind": "catalog",
+          "name": "Stehlampe",
+          "type": "stehlampe",
+          "color": "#f4efe4",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.1,
+            0,
+            0.11
+          ],
+          "r": 0,
+          "id": "custom-mwsbqnatffkn",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.15,
+            0,
+            0.46
+          ],
+          "r": 0,
+          "id": "custom-mwsbqieyaxbk",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqk6gpy4o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.64
+          ],
+          "r": 10.9956,
+          "id": "custom-mwsbizbvvxro",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.58,
+            0,
+            -0.13
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsfsrcsanb6",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-tarsele.ts",
+          "kind": "custom",
+          "name": "IKEA TARSELE Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.2
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsbth8849yw",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.488,
+            0,
+            0.462
+          ],
+          "r": 0,
+          "id": "custom-mwsg4q4kfyjj",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "links",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.39
+          ],
+          "r": 4.7124,
+          "id": "custom-mwsg4y0kemcf",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelblau)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelblau"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.61,
+            0,
+            1.21
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsfskib6t5w",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-oertraesk.ts",
+          "kind": "custom",
+          "name": "IKEA ÖRTRÄSK Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.107,
+            0,
+            1.084
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrrzw54s8vg",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-omar.ts",
+          "kind": "custom",
+          "name": "IKEA OMAR Regal verzinkt",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            1.15,
+            0.9
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsgaworh8qv",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.73,
+            0,
+            -1.49
+          ],
+          "r": 0,
+          "id": "custom-mwsgblfct320",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (13 × 18 cm)",
+          "opts": {
+            "size": "13 × 18 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          }
+        },
+        {
+          "p": [
+            1.73,
+            0,
+            -1.56
+          ],
+          "r": 0,
+          "id": "custom-mwsgbpxyv0oh",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (40 × 50 cm)",
+          "opts": {
+            "size": "40 × 50 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          }
+        },
+        {
+          "p": [
+            0.9,
+            0,
+            0.85
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsft2dgg9ru",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-tarsele.ts",
+          "kind": "custom",
+          "name": "IKEA TARSELE Couchtisch",
+          "opts": {},
+          "parent": "room"
+        }
+      ],
+      "deleted": [
+        "crate",
+        "table-plant-1",
+        "table-plant-2",
+        "table-plant-3",
+        "orchid",
+        "frame-a",
+        "frame-b",
+        "mug-0",
+        "suitcase",
+        "helmet",
+        "magazines",
+        "papers",
+        "charger",
+        "headphones",
+        "backpack",
+        "jar",
+        "mug-1",
+        "mug-2",
+        "mandarins",
+        "roll",
+        "notepad",
+        "umbrella",
+        "cards",
+        "boxes",
+        "candles",
+        "clothes-rack",
+        "tambour",
+        "side-table",
+        "board",
+        "ceiling-lamp",
+        "clock",
+        "gooseneck",
+        "calendar",
+        "floor-plant",
+        "bt-speaker",
+        "plate",
+        "pegboard"
+      ],
+      "whiteWalls": true
+    },
+    "updated": 1795389274665,
+    "by": "tab-2m9ajyc9",
+    "created_at": "2026-11-22T21:06:52.315782+00:00"
+  },
+  {
+    "id": "layout-mwsgg62818h",
+    "room": "wg-zimmer",
+    "name": "Tobi 3",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            2.042,
+            0,
+            -2.71
+          ],
+          "r": 17.2788,
+          "id": "custom-mwrs1w012jc9",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.08,
+            0,
+            0.13
+          ],
+          "r": 7.854,
+          "id": "custom-mwrs38aaf13o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-stockholm-sideboard.ts",
+          "kind": "custom",
+          "name": "IKEA STOCKHOLM 2025 Sideboard Eiche",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.042,
+            0,
+            -0.68
+          ],
+          "r": 17.2788,
+          "id": "custom-mwsbnvk1sejv",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-storklinta.ts",
+          "kind": "custom",
+          "name": "IKEA STORKLINTA Kommode 2 Schubladen (Eichenachbildung)",
+          "opts": {
+            "color": "Eichenachbildung"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqz5uieas",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,20 m)",
+          "opts": {
+            "hang": "2,20 m"
+          }
+        },
+        {
+          "p": [
+            0.32,
+            0,
+            -0.14
+          ],
+          "r": 0,
+          "id": "custom-mwsfuvuiudf2",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-aterloega.ts",
+          "kind": "custom",
+          "name": "IKEA ÅTERLÖGA Pouf mit Stauraum (Kilanda dunkelgrau)",
+          "opts": {
+            "cover": "Kilanda dunkelgrau"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.162,
+            1.21,
+            -2.956
+          ],
+          "r": 0,
+          "id": "custom-mwsgb4u78qwo",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.41,
+            1.251,
+            -2.945
+          ],
+          "r": 0,
+          "id": "custom-mwsgbyb4zi00",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (40 × 50 cm)",
+          "opts": {
+            "size": "40 × 50 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.6,
+            0,
+            0.76
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsgem4slu2w",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-oertraesk.ts",
+          "kind": "custom",
+          "name": "IKEA ÖRTRÄSK Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.17
+          ],
+          "r": 4.7124,
+          "id": "custom-mwsggewgv0ac",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            1.33,
+            0.74
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsgli8pjip4",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            1.53,
+            1.71
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsglk12wabp",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.207,
+            1.341,
+            0.748
+          ],
+          "r": 4.7124,
+          "id": "custom-mwsgndj3phve",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (30 × 40 cm)",
+          "opts": {
+            "size": "30 × 40 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            1.561,
+            1.69
+          ],
+          "r": 4.7124,
+          "id": "custom-mwsgql3x7xhg",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (30 × 40 cm)",
+          "opts": {
+            "size": "30 × 40 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {
+        "tv": {
+          "p": [
+            -2.08,
+            0.87,
+            0.13
+          ],
+          "r": 20.4204,
+          "parent": "room"
+        },
+        "bed": {
+          "p": [
+            1.229,
+            0,
+            -1.69
+          ],
+          "r": 10.9956,
+          "parent": "room"
+        },
+        "desk": {
+          "p": [
+            -1.26,
+            0,
+            2.47
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "ficus": {
+          "p": [
+            -2.079,
+            0,
+            -1.05
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "mouse": {
+          "p": [
+            0.18,
+            0.761,
+            0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "plate": {
+          "p": [
+            -0.16,
+            0.45,
+            0.02
+          ],
+          "r": 1.5708,
+          "parent": "custom-mwsft2dgg9ru"
+        },
+        "laptop": {
+          "p": [
+            0.35,
+            0.745,
+            -0.19
+          ],
+          "r": 6.0214,
+          "parent": "desk"
+        },
+        "mirror": {
+          "p": [
+            -2.225,
+            0,
+            1.32
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "pothos": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "parent": "tambour"
+        },
+        "candles": {
+          "p": [
+            0.17,
+            0.35,
+            0
+          ],
+          "r": -1.0472,
+          "parent": "custom-mwsgem4slu2w"
+        },
+        "keyboard": {
+          "p": [
+            -0.09,
+            0.755,
+            -0.01
+          ],
+          "r": 0,
+          "parent": "desk"
+        },
+        "pegboard": {
+          "p": [
+            1.34,
+            0,
+            0.51
+          ],
+          "r": 0
+        },
+        "suitcase": {
+          "p": [
+            0.47,
+            0.659,
+            0.127
+          ],
+          "r": 1.5708,
+          "parent": "duvet"
+        },
+        "wardrobe": {
+          "p": [
+            -1.232,
+            0,
+            -2.698
+          ],
+          "r": 6.2832,
+          "parent": "room"
+        },
+        "gooseneck": {
+          "p": [
+            0.79,
+            0.745,
+            0.103
+          ],
+          "r": 2.618,
+          "parent": "desk"
+        },
+        "sheepskin": {
+          "p": [
+            -1.06,
+            0.01,
+            2.35
+          ],
+          "r": 1.309,
+          "parent": "room"
+        },
+        "bt-speaker": {
+          "p": [
+            -1.33,
+            0,
+            -1.45
+          ],
+          "r": 0,
+          "parent": "room"
+        },
+        "side-table": {
+          "p": [
+            0.51,
+            0,
+            -2.03
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "tv-cabinet": {
+          "p": [
+            2.048,
+            0,
+            2.715
+          ],
+          "r": -1.5708,
+          "parent": "room"
+        },
+        "floor-plant": {
+          "p": [
+            -0.307,
+            0.911,
+            -0.039
+          ],
+          "r": 0,
+          "parent": "custom-mwrrzw54s8vg"
+        },
+        "laundry-bin": {
+          "p": [
+            -0.32,
+            0,
+            -2.69
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "pillow-mint": {
+          "p": [
+            -0.25,
+            0.964,
+            -0.713
+          ],
+          "r": 0.25,
+          "parent": "bed"
+        },
+        "office-chair": {
+          "p": [
+            -1.42,
+            0,
+            1.98
+          ],
+          "r": 0.7854,
+          "parent": "room"
+        },
+        "table-plant-3": {
+          "p": [
+            0.19,
+            0.75,
+            -0.51
+          ],
+          "r": 0,
+          "parent": "side-table"
+        },
+        "speaker-window": {
+          "p": [
+            0.66,
+            0.745,
+            -0.2
+          ],
+          "r": -0.35,
+          "parent": "desk"
+        }
+      },
+      "trash": [
+        {
+          "d": 0.48,
+          "h": 0.78,
+          "p": [
+            -1.502,
+            0,
+            0.198
+          ],
+          "r": 0,
+          "w": 0.8,
+          "id": "cat-mwr7qpod3l37",
+          "url": "https://www.ikea.com/de/de/p/jaettebo-2-5er-sitzelement-mit-recamiere-links-mit-nackenkissen-samsala-dunkelgelbgruen-s29490102/",
+          "kind": "catalog",
+          "name": "Kommode",
+          "type": "kommode",
+          "color": "#f2f1ec",
+          "parent": "room"
+        },
+        {
+          "d": 2,
+          "h": 0.45,
+          "p": [
+            -0.82,
+            0,
+            -0.382
+          ],
+          "r": -0.2618,
+          "w": 1.4,
+          "id": "cat-mwr7rb9dmbrd",
+          "kind": "catalog",
+          "name": "Bett",
+          "type": "bett",
+          "color": "#9aa39a",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.05,
+            0,
+            -1.343
+          ],
+          "r": -1.309,
+          "id": "custom-mwrry3wtdzca",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.34,
+            1.4,
+            -2.956
+          ],
+          "r": 0,
+          "id": "custom-mwrrzkj64emu",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.466,
+            0,
+            -1.552
+          ],
+          "r": 0,
+          "id": "custom-mwrrzj1gr633",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.12,
+            1.4,
+            0.3
+          ],
+          "r": -1.5708,
+          "id": "custom-mwrrzpqda6rm",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (55 cm)",
+          "opts": {
+            "len": "55 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.228,
+            1.4,
+            0.16
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrs0pj72prb",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.35,
+            0,
+            0.78
+          ],
+          "r": 0,
+          "id": "custom-mwrs0x6hv6yj",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.9,
+            0,
+            1.43
+          ],
+          "r": 0,
+          "id": "custom-mwrs0teeiz31",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.24,
+            0,
+            -1.95
+          ],
+          "r": 3.1416,
+          "id": "custom-mwrryz93o1kx",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "links",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "d": 0.35,
+          "h": 1.5,
+          "p": [
+            -1,
+            0,
+            0.95
+          ],
+          "r": 0,
+          "w": 0.35,
+          "id": "cat-mwr7rn4k0sa0",
+          "kind": "catalog",
+          "name": "Stehlampe",
+          "type": "stehlampe",
+          "color": "#f4efe4",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.1,
+            0,
+            0.11
+          ],
+          "r": 0,
+          "id": "custom-mwsbqnatffkn",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.15,
+            0,
+            0.46
+          ],
+          "r": 0,
+          "id": "custom-mwsbqieyaxbk",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mwsbqk6gpy4o",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          }
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.64
+          ],
+          "r": 10.9956,
+          "id": "custom-mwsbizbvvxro",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.58,
+            0,
+            -0.13
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsfsrcsanb6",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-tarsele.ts",
+          "kind": "custom",
+          "name": "IKEA TARSELE Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.2
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsbth8849yw",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.488,
+            0,
+            0.462
+          ],
+          "r": 0,
+          "id": "custom-mwsg4q4kfyjj",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelgelbgrün)",
+          "opts": {
+            "side": "links",
+            "cover": "Samsala dunkelgelbgrün"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.49,
+            0,
+            1.39
+          ],
+          "r": 4.7124,
+          "id": "custom-mwsg4y0kemcf",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-jaettebo.ts",
+          "kind": "custom",
+          "name": "IKEA JÄTTEBO 2,5er mit Récamiere (Samsala dunkelblau)",
+          "opts": {
+            "side": "rechts",
+            "cover": "Samsala dunkelblau"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            0.61,
+            0,
+            1.21
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsfskib6t5w",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-oertraesk.ts",
+          "kind": "custom",
+          "name": "IKEA ÖRTRÄSK Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            -2.107,
+            0,
+            1.084
+          ],
+          "r": 1.5708,
+          "id": "custom-mwrrzw54s8vg",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-omar.ts",
+          "kind": "custom",
+          "name": "IKEA OMAR Regal verzinkt",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "p": [
+            2.23,
+            1.15,
+            0.9
+          ],
+          "r": -1.5708,
+          "id": "custom-mwsgaworh8qv",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mosslanda.ts",
+          "kind": "custom",
+          "name": "IKEA MOSSLANDA Bilderleiste (115 cm)",
+          "opts": {
+            "len": "115 cm"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            1.73,
+            0,
+            -1.49
+          ],
+          "r": 0,
+          "id": "custom-mwsgblfct320",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (13 × 18 cm)",
+          "opts": {
+            "size": "13 × 18 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          }
+        },
+        {
+          "p": [
+            1.73,
+            0,
+            -1.56
+          ],
+          "r": 0,
+          "id": "custom-mwsgbpxyv0oh",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (40 × 50 cm)",
+          "opts": {
+            "size": "40 × 50 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          }
+        },
+        {
+          "p": [
+            0.9,
+            0,
+            0.85
+          ],
+          "r": 1.5708,
+          "id": "custom-mwsft2dgg9ru",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-tarsele.ts",
+          "kind": "custom",
+          "name": "IKEA TARSELE Couchtisch",
+          "opts": {},
+          "parent": "room"
+        },
+        {
+          "d": 0.9,
+          "h": 0.8,
+          "p": [
+            1.73,
+            0,
+            0.89
+          ],
+          "r": -1.5708,
+          "w": 2,
+          "id": "cat-mwr7ar41rvrq",
+          "kind": "catalog",
+          "name": "Sofa",
+          "type": "sofa",
+          "color": "#7c8088",
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.83,
+            0,
+            0.41
+          ],
+          "r": 0,
+          "id": "custom-mwsgh0w5pf4g",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara schwarzblau)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara schwarzblau"
+          }
+        },
+        {
+          "p": [
+            -1.145,
+            0,
+            -1.47
+          ],
+          "r": 0,
+          "id": "custom-mwsggvpfr9pi",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Saxemara graubeige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Saxemara graubeige"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -1.27,
+            0,
+            0.47
+          ],
+          "r": 0,
+          "id": "custom-mwsggtfgvwkq",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-mannarp.ts",
+          "kind": "custom",
+          "name": "IKEA MANNARP 3er-Sofa mit Récamiere (Gunnared beige)",
+          "opts": {
+            "legs": "BANKHULT Holz/braun 17 cm",
+            "side": "rechts",
+            "cover": "Gunnared beige"
+          }
+        },
+        {
+          "p": [
+            0.84,
+            1.74,
+            -0.74
+          ],
+          "r": 6.2832,
+          "id": "custom-mwsgnwiib5ev",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (30 × 40 cm)",
+          "opts": {
+            "size": "30 × 40 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "custom-mwsggewgv0ac"
+        }
+      ],
+      "deleted": [
+        "crate",
+        "table-plant-2",
+        "frame-a",
+        "frame-b",
+        "mug-0",
+        "suitcase",
+        "helmet",
+        "magazines",
+        "papers",
+        "charger",
+        "headphones",
+        "backpack",
+        "jar",
+        "mug-1",
+        "mug-2",
+        "mandarins",
+        "roll",
+        "notepad",
+        "umbrella",
+        "cards",
+        "boxes",
+        "clothes-rack",
+        "tambour",
+        "side-table",
+        "board",
+        "ceiling-lamp",
+        "clock",
+        "calendar",
+        "floor-plant",
+        "bt-speaker",
+        "plate",
+        "pegboard",
+        "table-plant-3",
+        "orchid",
+        "table-plant-1",
+        "gooseneck"
+      ],
+      "whiteWalls": true
+    },
+    "updated": 1795526978344,
+    "by": "tab-wsyvi57q",
+    "created_at": "2026-11-22T23:15:26.280679+00:00"
+  }
+]
