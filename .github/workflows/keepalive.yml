@@ -1,0 +1,34 @@
+name: Online-Speicher wach halten + Backup
+
+# Kostenlose Supabase-Projekte werden nach etwa einer Woche ohne Zugriff pausiert.
+# Dieser Lauf greift alle 3 Tage zu und legt dabei eine Kopie aller Layouts in backup/layouts.json ab.
+on:
+  schedule:
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Layouts abrufen
+        env:
+          URL: https://sgojhdmmtbwtwfyxgtzl.supabase.co/rest/v1/layouts?select=id,room,name,plan,updated,by,created_at&order=name
+          KEY: sb_publishable_cP5qzR-tYtfGsKAUwHPYGw_Baajet23
+        run: |
+          mkdir -p backup
+          curl -sf --retry 3 "$URL" -H "apikey: $KEY" | jq . > /tmp/layouts.json
+          test "$(jq length /tmp/layouts.json)" -gt 0
+          mv /tmp/layouts.json backup/layouts.json
+          # einmal im Monat ein Lebenszeichen, damit GitHub den Zeitplan nicht wegen Inaktivität abschaltet
+          if [ "$(date +%d)" -le 03 ]; then date -u +%Y-%m > backup/last-check.txt; fi
+      - name: Backup speichern
+        run: |
+          git add backup
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898699+github-actions[bot]@users.noreply.github.com" commit -m "Backup der Layouts"
+          git push
