@@ -15,6 +15,147 @@
     "created_at": "2026-11-22T14:46:28.976724+00:00"
   },
   {
+    "id": "layout-mxqh0wi38sh",
+    "room": "wg-zimmer",
+    "name": "Falk",
+    "plan": {
+      "added": [],
+      "moved": {
+        "bed": {
+          "p": [
+            -1.09,
+            0,
+            0.16
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        },
+        "mirror": {
+          "p": [
+            -1.62,
+            0,
+            2.953
+          ],
+          "r": 3.1416,
+          "parent": "room"
+        },
+        "tv-cabinet": {
+          "p": [
+            -2.048,
+            0,
+            1.24
+          ],
+          "r": 1.5708,
+          "parent": "room"
+        }
+      },
+      "cleared": {
+        "bed": [
+          "duvet",
+          "pillow-mint",
+          "pillow-dark"
+        ],
+        "desk": [
+          "monitor",
+          "laptop",
+          "keyboard",
+          "mouse",
+          "tablet",
+          "plate",
+          "papers",
+          "charger",
+          "speaker-window",
+          "speaker-wall",
+          "headphones",
+          "gooseneck"
+        ],
+        "tambour": [
+          "spot-lamp",
+          "pothos"
+        ],
+        "wardrobe": [
+          "magazines",
+          "helmet",
+          "bt-speaker"
+        ],
+        "side-table": [
+          "crate",
+          "table-plant-1",
+          "table-plant-2",
+          "table-plant-3",
+          "orchid",
+          "frame-a",
+          "frame-b",
+          "mug-0",
+          "mug-1",
+          "mug-2",
+          "jar",
+          "mandarins",
+          "notepad",
+          "roll",
+          "cards",
+          "umbrella"
+        ],
+        "tv-cabinet": [
+          "tv",
+          "dome-lamp"
+        ],
+        "clothes-rack": [
+          "clothes"
+        ]
+      },
+      "deleted": [
+        "duvet",
+        "pillow-mint",
+        "pillow-dark",
+        "monitor",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "tablet",
+        "plate",
+        "papers",
+        "charger",
+        "speaker-window",
+        "speaker-wall",
+        "headphones",
+        "gooseneck",
+        "tv",
+        "dome-lamp",
+        "magazines",
+        "helmet",
+        "bt-speaker",
+        "spot-lamp",
+        "pothos",
+        "crate",
+        "table-plant-1",
+        "table-plant-2",
+        "table-plant-3",
+        "orchid",
+        "frame-a",
+        "frame-b",
+        "mug-0",
+        "mug-1",
+        "mug-2",
+        "jar",
+        "mandarins",
+        "notepad",
+        "roll",
+        "cards",
+        "umbrella",
+        "clothes",
+        "floor-plant",
+        "candles",
+        "side-table"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1797446206915,
+    "by": "tab-10ane5el",
+    "created_at": "2026-12-16T18:35:43.454203+00:00"
+  },
+  {
     "id": "layout-mwrwcmqczkj",
     "room": "wg-zimmer",
     "name": "Isi",
@@ -152,183 +293,9 @@
     "created_at": "2026-11-22T20:54:01.22672+00:00"
   },
   {
-    "id": "layout-mwry855rs7g",
-    "room": "wg-zimmer",
-    "name": "Isi‘s Entwurf",
-    "plan": {
-      "added": [
-        {
-          "p": [
-            0,
-            0,
-            0
-          ],
-          "r": 0,
-          "id": "custom-mws8o6070ifo",
-          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
-          "kind": "custom",
-          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
-          "opts": {
-            "hang": "2,00 m"
-          },
-          "parent": "room"
-        }
-      ],
-      "moved": {},
-      "cleared": {},
-      "deleted": [
-        "calendar",
-        "clock",
-        "pegboard",
-        "desk",
-        "sheepskin",
-        "office-chair",
-        "tv-cabinet",
-        "wardrobe",
-        "tambour",
-        "side-table",
-        "clothes-rack",
-        "boxes",
-        "ficus",
-        "floor-plant",
-        "candles",
-        "suitcase",
-        "laundry-bin",
-        "backpack",
-        "board",
-        "mirror",
-        "ceiling-lamp",
-        "bed"
-      ],
-      "stashed": [],
-      "whiteWalls": true
-    },
-    "updated": 1795376262263,
-    "by": "tab-68up9eku",
-    "created_at": "2026-11-22T14:45:18.61921+00:00"
-  },
-  {
-    "id": "layout-mwtreghej29",
-    "room": "wg-zimmer",
-    "name": "Layout 8",
-    "plan": {
-      "added": [],
-      "moved": {
-        "plate": {
-          "p": [
-            -0.55,
-            0.745,
-            0.11
-          ],
-          "r": 0,
-          "parent": "desk"
-        }
-      },
-      "cleared": {},
-      "deleted": [],
-      "stashed": []
-    },
-    "updated": 1795468208146,
-    "by": "tab-tq988a1l",
-    "created_at": "2026-11-23T21:09:48.320139+00:00"
-  },
-  {
-    "id": "layout-mwtr9rroxkv",
-    "room": "wg-zimmer",
-    "name": "Test",
-    "plan": {
-      "added": [
-        {
-          "p": [
-            -0.341,
-            0,
-            -0.724
-          ],
-          "r": 0,
-          "id": "custom-mwtral5keou7",
-          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
-          "kind": "custom",
-          "name": "Bilderrahmen mit Bild (13 × 18 cm)",
-          "opts": {
-            "size": "13 × 18 cm",
-            "frame": "schwarz",
-            "motif": "Berge",
-            "mount": "stehend (Leiste/Regal)",
-            "orient": "Hochformat"
-          },
-          "parent": "room"
-        },
-        {
-          "p": [
-            -0.84,
-            0,
-            -2.14
-          ],
-          "r": 0,
-          "id": "custom-mwtraulxkf53",
-          "key": "../../../../demos/wg-zimmer/custom/ikea-aterloega.ts",
-          "kind": "custom",
-          "name": "IKEA ÅTERLÖGA Pouf mit Stauraum (Kilanda dunkelgrau)",
-          "opts": {
-            "cover": "Kilanda dunkelgrau"
-          },
-          "parent": "room"
-        }
-      ],
-      "moved": {
-        "bed": {
-          "p": [
-            1.229,
-            0,
-            0.22
-          ],
-          "r": 4.7124,
-          "parent": "room"
-        },
-        "clothes-rack": {
-          "p": [
-            1.3,
-            0,
-            -2.754
-          ],
-          "r": 0,
-          "parent": "room"
-        }
-      },
-      "cleared": {},
-      "deleted": [
-        "calendar",
-        "clock",
-        "pegboard",
-        "desk",
-        "sheepskin",
-        "office-chair",
-        "tv-cabinet",
-        "wardrobe",
-        "tambour",
-        "side-table",
-        "boxes",
-        "ficus",
-        "floor-plant",
-        "candles",
-        "suitcase",
-        "laundry-bin",
-        "backpack",
-        "board",
-        "mirror",
-        "ceiling-lamp"
-      ],
-      "stashed": [],
-      "whiteWalls": true
-    },
-    "updated": 1795468073086,
-    "by": "tab-5hm6n3uu",
-    "created_at": "2026-11-23T21:06:09.849308+00:00"
-  },
-  {
     "id": "layout-mwrv4d5v",
     "room": "wg-zimmer",
-    "name": "Tobi 1",
+    "name": "isi 1",
     "plan": {
       "added": [
         {
@@ -893,9 +860,183 @@
       ],
       "whiteWalls": true
     },
-    "updated": 1795381605949,
-    "by": "tab-9ltavtca",
+    "updated": 1797446130696,
+    "by": "tab-10ane5el",
     "created_at": "2026-11-22T17:39:10.500734+00:00"
+  },
+  {
+    "id": "layout-mwry855rs7g",
+    "room": "wg-zimmer",
+    "name": "Isi‘s Entwurf",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "r": 0,
+          "id": "custom-mws8o6070ifo",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-ps-2026-leuchte.ts",
+          "kind": "custom",
+          "name": "IKEA PS 2026 Hängeleuchte Ø 90 (2,00 m)",
+          "opts": {
+            "hang": "2,00 m"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {},
+      "cleared": {},
+      "deleted": [
+        "calendar",
+        "clock",
+        "pegboard",
+        "desk",
+        "sheepskin",
+        "office-chair",
+        "tv-cabinet",
+        "wardrobe",
+        "tambour",
+        "side-table",
+        "clothes-rack",
+        "boxes",
+        "ficus",
+        "floor-plant",
+        "candles",
+        "suitcase",
+        "laundry-bin",
+        "backpack",
+        "board",
+        "mirror",
+        "ceiling-lamp",
+        "bed"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1795376262263,
+    "by": "tab-68up9eku",
+    "created_at": "2026-11-22T14:45:18.61921+00:00"
+  },
+  {
+    "id": "layout-mwtreghej29",
+    "room": "wg-zimmer",
+    "name": "Layout 8",
+    "plan": {
+      "added": [],
+      "moved": {
+        "plate": {
+          "p": [
+            -0.55,
+            0.745,
+            0.11
+          ],
+          "r": 0,
+          "parent": "desk"
+        }
+      },
+      "cleared": {},
+      "deleted": [],
+      "stashed": []
+    },
+    "updated": 1795468208146,
+    "by": "tab-tq988a1l",
+    "created_at": "2026-11-23T21:09:48.320139+00:00"
+  },
+  {
+    "id": "layout-mwtr9rroxkv",
+    "room": "wg-zimmer",
+    "name": "Test",
+    "plan": {
+      "added": [
+        {
+          "p": [
+            -0.341,
+            0,
+            -0.724
+          ],
+          "r": 0,
+          "id": "custom-mwtral5keou7",
+          "key": "../../../../demos/wg-zimmer/custom/bilderrahmen.ts",
+          "kind": "custom",
+          "name": "Bilderrahmen mit Bild (13 × 18 cm)",
+          "opts": {
+            "size": "13 × 18 cm",
+            "frame": "schwarz",
+            "motif": "Berge",
+            "mount": "stehend (Leiste/Regal)",
+            "orient": "Hochformat"
+          },
+          "parent": "room"
+        },
+        {
+          "p": [
+            -0.84,
+            0,
+            -2.14
+          ],
+          "r": 0,
+          "id": "custom-mwtraulxkf53",
+          "key": "../../../../demos/wg-zimmer/custom/ikea-aterloega.ts",
+          "kind": "custom",
+          "name": "IKEA ÅTERLÖGA Pouf mit Stauraum (Kilanda dunkelgrau)",
+          "opts": {
+            "cover": "Kilanda dunkelgrau"
+          },
+          "parent": "room"
+        }
+      ],
+      "moved": {
+        "bed": {
+          "p": [
+            1.229,
+            0,
+            0.22
+          ],
+          "r": 4.7124,
+          "parent": "room"
+        },
+        "clothes-rack": {
+          "p": [
+            1.3,
+            0,
+            -2.754
+          ],
+          "r": 0,
+          "parent": "room"
+        }
+      },
+      "cleared": {},
+      "deleted": [
+        "calendar",
+        "clock",
+        "pegboard",
+        "desk",
+        "sheepskin",
+        "office-chair",
+        "tv-cabinet",
+        "wardrobe",
+        "tambour",
+        "side-table",
+        "boxes",
+        "ficus",
+        "floor-plant",
+        "candles",
+        "suitcase",
+        "laundry-bin",
+        "backpack",
+        "board",
+        "mirror",
+        "ceiling-lamp"
+      ],
+      "stashed": [],
+      "whiteWalls": true
+    },
+    "updated": 1795468073086,
+    "by": "tab-5hm6n3uu",
+    "created_at": "2026-11-23T21:06:09.849308+00:00"
   },
   {
     "id": "layout-mwsbuu2lc3r",
@@ -1221,9 +1362,9 @@
         },
         "laundry-bin": {
           "p": [
-            -0.26,
+            -1.63,
             0,
-            -2.813
+            -1.68
           ],
           "r": 0,
           "parent": "room"
@@ -1705,12 +1846,13 @@
         "floor-plant",
         "bt-speaker",
         "plate",
-        "pegboard"
+        "pegboard",
+        "laundry-bin"
       ],
       "whiteWalls": true
     },
-    "updated": 1795389274665,
-    "by": "tab-2m9ajyc9",
+    "updated": 1797447102043,
+    "by": "tab-10ane5el",
     "created_at": "2026-11-22T21:06:52.315782+00:00"
   },
   {
